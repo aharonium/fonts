@@ -26,11 +26,13 @@ FONTS INCLUDED WITHIN THIS FONT PACK
 — Shlomo, ShlomoStam, and ShlomoSemiStam (Shlomo Orbach)
 — Shofar (Yoram Gnat, Culmus)
 — Sofer Stam Ashkenaz (Yoram Gnat, Culmus; Mordechai Shaliehsaboo/Sofer) 
-— Sofer Stam Sefarad (Yoram Gnat, Culmus; Mordechai Shaliehsaboo/Sofer)
+— Sofer Stam Sefarad (Mordechai Shaliehsaboo/Sofer; marks from Yoram Gnat, Culmus)
+— Sofer Stam Sefarad Classic (Yoram Gnat, Culmus; Mordechai Shaliehsaboo/Sofer)
 — Taamey Ashkenaz (Yoram Gnat, Culmus) 
 — Taamey David (Yoram Gnat, Culmus)
 — Taamey Frank/Frank Sofer (Yoram Gnat, Culmus;  Mordechai Shaliehsaboo/Sofer)
-— Vilna Sofer (Alan Hoenig/Omega Makor; Mordechai Shaliehsaboo/Sofer)
+— Vilna Classic (Culmus; Mordechai Shaliehsaboo/Sofer)
+— Vilna Sofer (Mordechai Shaliehsaboo/Sofer; marks from Yoram Gnat, Culmus)
 
 
 35+ fonts supporting niqud (w/out t'amim)

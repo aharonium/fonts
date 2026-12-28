@@ -1,5 +1,13 @@
 CHANGES
 
+Next version
+
++ Added VilnaClassic by Sofer Books (based on Drugulin by Culmus). These are the letters VilnaSofer had until now.
++ Added SoferStamSefaradClassic by Sofer Books (based on StamSefaradCLM). These are the letters SoferStamSefarad had until now.
+• Updated all the Sofer Books fonts to their current versions (18 December 2026). VilnaSofer and SoferStamSefarad have new letters.
++ Added upstreams.json and UPSTREAMS.md: where each font comes from, and a weekly check for newer versions
+
+
 Version 2026.11.22
 
 + Added ProtoCanaanite alternate forms 2 and 3 (present in Yorma Gnat's original Proto Canaanite font but largely inaccessible
