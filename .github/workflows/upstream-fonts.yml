@@ -1,0 +1,50 @@
+# Once a week, compare the font pack with the projects its fonts come from and
+# open (or refresh) one pull request if anything changed. See UPSTREAMS.md.
+name: Check upstream fonts
+
+on:
+  schedule:
+    - cron: "23 10 * * 1"   # Mondays, 10:23 UTC
+  workflow_dispatch:        # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency: upstream-fonts
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install -q fonttools==4.67.0
+      - name: Compare with upstream
+        id: compare
+        continue-on-error: true
+        run: '"$RUNNER_TEMP/venv/bin/python" scripts/sync_upstreams.py --report "$RUNNER_TEMP/report.md"'
+      - name: Show the report
+        run: cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+      - name: Open or refresh the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing to propose."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q -B upstream-fonts
+          git commit -q -m "Fonts updated from upstream ($(date -u +%F))"
+          git push -q --force origin upstream-fonts
+          number=$(gh pr list --repo "$GITHUB_REPOSITORY" --head upstream-fonts --state open --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" --base "$BASE" --head upstream-fonts \
+              --title "Font updates from upstream" --body-file "$RUNNER_TEMP/report.md"
+          fi
+      - name: Fail if an upstream could not be reached
+        if: steps.compare.outcome == 'failure'
+        run: exit 1

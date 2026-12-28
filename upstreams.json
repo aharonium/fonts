@@ -1,0 +1,958 @@
+{
+  "sources": [
+    {
+      "id": "sofer",
+      "fonts": "Vilna Sofer, Vilna Classic, Frank Sofer, Hadassah, Mekorot Rashi, Sofer Stam Ashkenaz, Sofer Stam Sefarad and Sefarad Classic, and the Sofer versions of Keter Aram Tsova, Keter YG, Shofar, Taamey Ashkenaz and Taamey David",
+      "repo": "https://github.com/soferbooks/sofer-fonts",
+      "policy": "sync",
+      "reviewed": "396a9965cd647ea9cc7db8e0002a0ca97b8255a4",
+      "activity": "Active (Dec 2026)",
+      "versions": "version field stays 0.931; compared by file",
+      "notes": "Maintained by Mordechai Shaliehsaboo. Names are sometimes reused for new letters, so look at the fonts before merging. The fonts under \"skip\" are Sofer versions this pack does not carry.",
+      "skip": [
+        "modified/DavidLibre-Bold.ttf",
+        "modified/DavidLibre-Regular.ttf",
+        "modified/DejaVuSans.ttf",
+        "modified/FrankRuehlCLM-Bold.ttf",
+        "modified/FrankRuehlCLM-BoldOblique.ttf",
+        "modified/FrankRuehlCLM-Medium.ttf",
+        "modified/FrankRuehlCLM-MediumOblique.ttf",
+        "modified/KeterYG-BoldOblique.ttf",
+        "modified/KeterYG-MediumOblique.ttf",
+        "modified/NotoRashiHebrew-Bold.ttf",
+        "modified/NotoRashiHebrew-Regular.ttf",
+        "modified/NotoSerifHebrew-Bold.ttf",
+        "modified/NotoSerifHebrew-Regular.ttf",
+        "modified/SimpleCLM-Bold.ttf",
+        "modified/SimpleCLM-BoldOblique.ttf",
+        "modified/SimpleCLM-Medium.ttf",
+        "modified/SimpleCLM-MediumOblique.ttf"
+      ],
+      "files": {
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/FrankSofer-Bold.ttf": "fonts/FrankSofer-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/FrankSofer.ttf": "fonts/FrankSofer.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/FrankSofer/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/Hadassah-Bold.ttf": "fonts/Hadassah-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/Hadassah.ttf": "fonts/Hadassah.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Hadassah/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/KeterAramTsova.ttf": "modified/KeterAramTsova.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterAramTsova/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/KeterYG-Bold.ttf": "modified/KeterYG-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/KeterYG-Medium.ttf": "modified/KeterYG-Medium.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/KeterYG/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/ShofarDemi-Bold.ttf": "modified/ShofarDemi-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/ShofarRegular.ttf": "modified/ShofarRegular.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/Shofar/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/SoferStamAshkenaz.ttf": "fonts/SoferStamAshkenaz.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamAshkenaz/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/SoferStamSefarad.ttf": "fonts/SoferStamSefarad.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefarad/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/TaameyAshkenaz-Bold.ttf": "modified/TaameyAshkenaz-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/TaameyAshkenaz-Medium.ttf": "modified/TaameyAshkenaz-Medium.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyAshkenaz/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/TaameyDavidCLM-Bold.ttf": "modified/TaameyDavidCLM-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/TaameyDavidCLM-Medium.ttf": "modified/TaameyDavidCLM-Medium.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/TaameyDavidCLM/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/MekorotRashi-Bold.ttf": "fonts/MekorotRashi-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/MekorotRashi.ttf": "fonts/MekorotRashi.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/MekorotRashi/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/VilnaSofer-Bold.ttf": "fonts/VilnaSofer-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/VilnaSofer.ttf": "fonts/VilnaSofer.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Mekorot Font improvements/VilnaSofer/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/MekorotRashi-Bold.ttf": "fonts/MekorotRashi-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/MekorotRashi.ttf": "fonts/MekorotRashi.ttf",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/DAVID-LIBRE-OFL.txt": "licenses/DAVID-LIBRE-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/DEJAVU-LICENSE.txt": "licenses/DEJAVU-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/EZRA-SIL-copyright.txt": "licenses/EZRA-SIL-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/GPL-2.txt": "licenses/GPL-2.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/GUST-FONT-LICENSE.txt": "licenses/GUST-FONT-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/KETER-ARAM-TSOVA-LICENSE.txt": "licenses/KETER-ARAM-TSOVA-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/MEKOROT-OFL.txt": "licenses/MEKOROT-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/NOTO-NASKH-ARABIC-OFL.txt": "licenses/NOTO-NASKH-ARABIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/NOTO-RASHI-HEBREW-OFL.txt": "licenses/NOTO-RASHI-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/NOTO-SANS-COPTIC-OFL.txt": "licenses/NOTO-SANS-COPTIC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/NOTO-SANS-SYRIAC-OFL.txt": "licenses/NOTO-SANS-SYRIAC-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/NOTO-SERIF-HEBREW-OFL.txt": "licenses/NOTO-SERIF-HEBREW-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/NOTO-SERIF-OFL.txt": "licenses/NOTO-SERIF-OFL.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/SHOFAR-LICENSE.txt": "licenses/SHOFAR-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/STIX-LICENSE.txt": "licenses/STIX-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/TAAMEY-ASHKENAZ-LICENSE.txt": "licenses/TAAMEY-ASHKENAZ-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/TAAMEY-D-LICENSE.txt": "licenses/TAAMEY-D-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels (no cantillation)/Sofer Fonts (GPL+FE)/MekorotRashi/licenses/TAAMEY-DAVID-LICENSE.txt": "licenses/TAAMEY-DAVID-LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/VilnaClassic/VilnaClassic.ttf": "fonts/VilnaClassic.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/VilnaClassic/VilnaClassic-Bold.ttf": "fonts/VilnaClassic-Bold.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/VilnaClassic/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/VilnaClassic/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/VilnaClassic/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefaradClassic/SoferStamSefaradClassic.ttf": "fonts/SoferStamSefaradClassic.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefaradClassic/README.md": "README.md",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefaradClassic/LICENSE": "LICENSE",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/Culmus Font Improvements/SoferStamSefaradClassic/licenses/CULMUS-copyright.txt": "licenses/CULMUS-copyright.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Sofer Books (GPL+FE)/CHANGES.md": "modified/CHANGES.md"
+      }
+    },
+    {
+      "id": "tzviscript",
+      "fonts": "TzviScript Block and Cursive (16 fonts)",
+      "repo": "https://github.com/Hbleiberg/TzviScript",
+      "policy": "pending",
+      "reviewed": null,
+      "activity": "Active, new (Dec 2026)",
+      "versions": "— / Block 1.006, Cursive 1.003",
+      "notes": "Harrison Bleiberg, SIL OFL 1.1 with Reserved Font Names. To add: change \"pending\" to \"sync\" in upstreams.json and run the check.",
+      "files": {
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/LICENSE.txt": "fonts/block/LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/TzviScript-Block-Solid.ttf": "fonts/block/TzviScript-Block-Solid.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/TzviScript-Block-StrokeGuide.ttf": "fonts/block/TzviScript-Block-StrokeGuide.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/TzviScriptBlockGuideLined.ttf": "fonts/block/TzviScriptBlockGuideLined.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/TzviScriptBlockGuideLnTrace.ttf": "fonts/block/TzviScriptBlockGuideLnTrace.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/TzviScriptBlockGuideTrace.ttf": "fonts/block/TzviScriptBlockGuideTrace.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/TzviScriptBlockSolidLined.ttf": "fonts/block/TzviScriptBlockSolidLined.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/TzviScriptBlockSolidLnTrace.ttf": "fonts/block/TzviScriptBlockSolidLnTrace.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Block/TzviScriptBlockSolidTrace.ttf": "fonts/block/TzviScriptBlockSolidTrace.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/LICENSE.txt": "fonts/cursive/LICENSE.txt",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/TzviScript-Cursive-Solid.ttf": "fonts/cursive/TzviScript-Cursive-Solid.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/TzviScript-Cursive-StrokeGuide.ttf": "fonts/cursive/TzviScript-Cursive-StrokeGuide.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/TzviScriptCursiveGuideLined.ttf": "fonts/cursive/TzviScriptCursiveGuideLined.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/TzviScriptCursiveGuideLnTrace.ttf": "fonts/cursive/TzviScriptCursiveGuideLnTrace.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/TzviScriptCursiveGuideTrace.ttf": "fonts/cursive/TzviScriptCursiveGuideTrace.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/TzviScriptCursiveSolidLined.ttf": "fonts/cursive/TzviScriptCursiveSolidLined.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/TzviScriptCursiveSolidLnTrace.ttf": "fonts/cursive/TzviScriptCursiveSolidLnTrace.ttf",
+        "Fonts/Hebrew Letters with Vowels and Cantillation/Harrison Bleiberg (OFL)/TzviScript Cursive/TzviScriptCursiveSolidTrace.ttf": "fonts/cursive/TzviScriptCursiveSolidTrace.ttf"
+      }
+    },
+    {
+      "id": "culmus",
+      "fonts": "Aharoni, Caladings, David, Drugulin, Ellinia, Frank Ruehl, Hadasim, Keter YG, Miriam, Miriam Mono, Nachlieli, Shofar, Simple, Stam Ashkenaz, Stam Sefarad, Yehuda (all CLM)",
+      "repo": "https://github.com/Culmus/hebrew-fonts",
+      "policy": "watch",
+      "reviewed": "a556588e12c412d1ffbec29a572e56cbc1bb5a02",
+      "activity": "Occasional (Aug 2024)",
+      "versions": "0.140 / 0.140",
+      "notes": "Maxim Iorsh's own repository. It holds FontForge sources, not finished fonts, so take the fonts from the SourceForge release. Improvements to Simple CLM can be offered here as a pull request.",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "culmus-fancy",
+      "fonts": "Anka, Comix No2, Dorian, Farissol, Gan, Gladia, Hillel, Horev, Journal, Ktav Yad, Lulav, Ozrad, Trashim (all CLM)",
+      "repo": "https://github.com/Culmus/fancy-fonts",
+      "policy": "watch",
+      "reviewed": "2f99351184ba5d1798d990ff50ad68559c0a7c86",
+      "activity": "Empty so far (May 2025)",
+      "versions": "",
+      "notes": "Set up by Maxim Iorsh, with only a licence file in it. Watched in case fonts arrive.",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "taamey-d",
+      "fonts": "Taamey Frank CLM, and the marks of every Sofer font",
+      "repo": "https://github.com/bdenckla/MAM-basics",
+      "policy": "watch",
+      "reviewed": "4150bb7307d99732952923aa585627eda20b90cc",
+      "activity": "Active (Dec 2026)",
+      "versions": "0.110 / not compared",
+      "notes": "Ben Denckla's Taamey D, a corrected Taamey Frank CLM. Not in this pack; Frank Sofer is made from it.",
+      "watch": [
+        "Taamey-D/font-m-TaD/"
+      ]
+    },
+    {
+      "id": "noto-hebrew",
+      "fonts": "Noto Sans Hebrew, Noto Serif Hebrew, Noto Rashi Hebrew",
+      "repo": "https://github.com/notofonts/hebrew",
+      "policy": "watch",
+      "reviewed": "3d639736161377dd9acf51441dd17e44daea0da4",
+      "activity": "Active (Oct 2026)",
+      "versions": "Sans 2.000 / 3.001; Serif 2.000 / 2.004; Rashi 1.001 / 1.007",
+      "notes": "Sources only; finished fonts are attached to its releases.",
+      "watch": [
+        "sources/"
+      ]
+    },
+    {
+      "id": "arimo",
+      "fonts": "Arimo",
+      "repo": "https://github.com/googlefonts/arimo",
+      "policy": "watch",
+      "reviewed": "22e482e2ce0ebb2e6f88ba49d029d60f558d5d67",
+      "activity": "Active (Nov 2026)",
+      "versions": "1.23 / 1.33",
+      "notes": "",
+      "watch": [
+        "fonts/ttf/"
+      ]
+    },
+    {
+      "id": "tinos",
+      "fonts": "Tinos",
+      "repo": "https://github.com/googlefonts/tinos",
+      "policy": "watch",
+      "reviewed": "4106aab86ddefe26d58a69745e04ae9479d22993",
+      "activity": "Active (Nov 2026)",
+      "versions": "1.23 / 1.340",
+      "notes": "",
+      "watch": [
+        "fonts/ttf/"
+      ]
+    },
+    {
+      "id": "cousine",
+      "fonts": "Cousine",
+      "repo": "https://github.com/googlefonts/cousine",
+      "policy": "watch",
+      "reviewed": "c0fbdb438443968c884a5c13f5f9bee916a7f89b",
+      "activity": "Active (Jun 2026)",
+      "versions": "1.21 / 1.241",
+      "notes": "",
+      "watch": [
+        "fonts/ttf/"
+      ]
+    },
+    {
+      "id": "frank-ruhl-libre",
+      "fonts": "Frank Ruhl Libre",
+      "repo": "https://github.com/Fontef/frankruhllibre",
+      "policy": "watch",
+      "reviewed": "2372d1998e51dc011f86554c0d23f1ccf44afddf",
+      "activity": "Quiet (Feb 2024)",
+      "versions": "5.000 / 6.004",
+      "notes": "",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "david-libre",
+      "fonts": "David Libre",
+      "repo": "https://github.com/meirsadan/david-hofshi",
+      "policy": "watch",
+      "reviewed": "15496c1be77e35f3fa3d0df14a2c2c6f9adfd297",
+      "activity": "Quiet (Feb 2024)",
+      "versions": "1.000 / 1.100",
+      "notes": "",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "heebo",
+      "fonts": "Heebo",
+      "repo": "https://github.com/OdedEzer/heebo",
+      "policy": "watch",
+      "reviewed": "76c7d538568d3e6d7f052a12c5675c84430df25f",
+      "activity": "Quiet (Nov 2023)",
+      "versions": "2.001 / 3.100",
+      "notes": "",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "miriam-libre",
+      "fonts": "Miriam Libre",
+      "repo": "https://github.com/simoncozens/miriam-libre",
+      "policy": "watch",
+      "reviewed": "fc1dbbb7ef6f331b10771c22d33b4bf7543efbd8",
+      "activity": "Quiet (Apr 2024)",
+      "versions": "1.000 / 2.000",
+      "notes": "The version Google Fonts uses. Michal Sahar's original (MichalSahar/Miriam-Libre) stopped at 1.000.",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "rubik",
+      "fonts": "Rubik",
+      "repo": "https://github.com/googlefonts/rubik",
+      "policy": "watch",
+      "reviewed": "e337a5f69a9bea30e58d05bd40184d79cc099628",
+      "activity": "Quiet (Jun 2023)",
+      "versions": "2.000 / 2.300",
+      "notes": "Now one variable font instead of ten files.",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "plex",
+      "fonts": "IBM Plex Sans Hebrew",
+      "repo": "https://github.com/IBM/plex",
+      "policy": "watch",
+      "reviewed": "8b06138d4db20ddf4436d25717e9e6fe0be7ed7f",
+      "activity": "Active; Hebrew unchanged since Jun 2024",
+      "versions": "1.1 / 1.3",
+      "notes": "",
+      "watch": [
+        "packages/plex-sans-hebrew/fonts/"
+      ]
+    },
+    {
+      "id": "gveret-levin",
+      "fonts": "Gveret Levin",
+      "repo": "https://github.com/AlefAlefAlef/gveret-levin",
+      "policy": "watch",
+      "reviewed": "b383a9c00863837b1b88b4d0365f43a304007dae",
+      "activity": "Quiet (Nov 2025)",
+      "versions": "1.000 / 2.000",
+      "notes": "Published by AlefAlefAlef itself.",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "assistant",
+      "fonts": "Assistant",
+      "repo": "https://github.com/TypeNetwork/Assistant",
+      "policy": "watch",
+      "reviewed": "73583aa22697dbc8b797ad8300c4eeb322141b5c",
+      "activity": "Quiet (font files); maintained",
+      "versions": "2.001 / 3.000",
+      "notes": "The version Google Fonts uses. Ben Nathan's original (hafontia-zz/Assistant) stopped at 2.001.",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "amatic",
+      "fonts": "Amatic SC, Amatica SC",
+      "repo": "https://github.com/googlefonts/AmaticSC",
+      "policy": "watch",
+      "reviewed": "308846136d2dcfb6aef2160d7e927698cdaf9c05",
+      "activity": "Quiet (Feb 2025)",
+      "versions": "2.000 / 2.505",
+      "notes": "",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "varela-round",
+      "fonts": "Varela Round",
+      "repo": "https://github.com/avrahamcornfeld/Varela-Round-Hebrew",
+      "policy": "watch",
+      "reviewed": "acfa070b9e1c74bf8589c9b2e81cafae16f65173",
+      "activity": "Dormant (2020)",
+      "versions": "3.000 / 3.010",
+      "notes": "",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "secular",
+      "fonts": "Secular One",
+      "repo": "https://github.com/googlefonts/secular",
+      "policy": "watch",
+      "reviewed": "876882c34f37865c4486ee6b06d46764e863f843",
+      "activity": "Quiet (font from Jun 2023)",
+      "versions": "1.000 / 1.002",
+      "notes": "",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "fredoka",
+      "fonts": "Fredoka One",
+      "repo": "https://github.com/googlefonts/Fredoka-One",
+      "policy": "watch",
+      "reviewed": "35c584ff23450c9bcdf8819706e12fcdeefe1712",
+      "activity": "Dormant (2022)",
+      "versions": "2.000 / 2.001",
+      "notes": "Renamed Fredoka, with more weights.",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "open-sans",
+      "fonts": "Open Sans Hebrew",
+      "repo": "https://github.com/googlefonts/opensans",
+      "policy": "watch",
+      "reviewed": "6cbc400d4855abee59d85c4ed871d510399bce7b",
+      "activity": "Quiet (font from Nov 2023)",
+      "versions": "2.001 / 3.003",
+      "notes": "The Hebrew is now part of Open Sans itself. The old separate Open Sans Hebrew is finished.",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "firago",
+      "fonts": "FiraGO",
+      "repo": "https://github.com/bBoxType/FiraGO",
+      "policy": "watch",
+      "reviewed": "5bbcb9d066ab563686ed1de1e6f62eec0148e82d",
+      "activity": "Quiet (Nov 2025)",
+      "versions": "1.001 / 1.001",
+      "notes": "",
+      "watch": [
+        "Fonts/"
+      ]
+    },
+    {
+      "id": "hatkafa",
+      "fonts": "Hatkafa",
+      "repo": "https://github.com/profesyonal/hatkafa-font",
+      "policy": "watch",
+      "reviewed": "0844b9338d746e5d2da58d8e530808aed096beac",
+      "activity": "Active, new (Sep 2026)",
+      "versions": "1.003 / 1.003",
+      "notes": "",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "solitreo",
+      "fonts": "Solitreo",
+      "repo": "https://github.com/ladinoprojects/solitreo",
+      "policy": "watch",
+      "reviewed": "9b03239708d7d37e86cb2594cf9360121be0740e",
+      "activity": "Dormant (2022)",
+      "versions": "1.100 / 1.100",
+      "notes": "",
+      "watch": [
+        "fonts/"
+      ]
+    },
+    {
+      "id": "suez",
+      "fonts": "Suez One",
+      "repo": "https://github.com/MichalSahar/Suez",
+      "policy": "watch",
+      "reviewed": "04af4fcca02b34b461033520fc758132f7519c49",
+      "activity": "Dormant (2016)",
+      "versions": "1.000 / 1.000",
+      "notes": "",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "bellefair",
+      "fonts": "Bellefair",
+      "repo": "https://github.com/shinntype/bellefair",
+      "policy": "watch",
+      "reviewed": "879a39cbf0b78b01a14f7f750927a075da4055f8",
+      "activity": "Dormant (2017)",
+      "versions": "1.003 / 1.003",
+      "notes": "",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "esther",
+      "fonts": "E Yehoash Esther",
+      "repo": "https://github.com/MarnieRM/The-Evelyn-Yehoash-s-Esther-Font",
+      "policy": "watch",
+      "reviewed": "e455163029be4140b7a8f055caa3f36751be5924",
+      "activity": "Dormant (Mar 2023)",
+      "versions": "1.000 / not compared",
+      "notes": "",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "keter-yg-yiddish",
+      "fonts": "Keter YG",
+      "repo": "https://github.com/ibleaman/Keter-YG",
+      "policy": "watch",
+      "reviewed": "ba87b7342343c60048e7150cf62cdb9fc3634031",
+      "activity": "Dormant (2018)",
+      "versions": "0.103yg / 0.062",
+      "notes": "Isaac Bleaman's branch of Yoram Gnat's font, which adds Yiddish. Not the original.",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "mekorot",
+      "fonts": "Mekorot Rashi, Mekorot Vilna",
+      "repo": "https://github.com/googlefonts/mekorot",
+      "policy": "watch",
+      "reviewed": "d95ada3c3d92c08a948bff7358ae4e5104b18dcb",
+      "activity": "Active (Nov 2026)",
+      "versions": "0.100 / 2.000",
+      "notes": "Rebuilt by Google Fonts under the OFL. The old SourceForge files are kept there under archive/.",
+      "watch": [
+        "fonts/",
+        "archive/"
+      ]
+    },
+    {
+      "id": "cardo",
+      "fonts": "Cardo",
+      "repo": "https://github.com/ryanfb/Cardo",
+      "policy": "watch",
+      "reviewed": "48785983871c991a632909de80b962db9f4ac397",
+      "activity": "Dormant (2015)",
+      "versions": "1.045 / not compared",
+      "notes": "A mirror; David Perry's own site is the source.",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "patin",
+      "fonts": "OSP Le Patin Helvète",
+      "repo": "https://github.com/osp/osp.foundry.le-patin-helvete",
+      "policy": "watch",
+      "reviewed": "bb8bedb50df57120428d280b9c798f79b312b279",
+      "activity": "Dormant (2014)",
+      "versions": "0.9 / 0.9",
+      "notes": "A mirror kept by OSP.",
+      "watch": [
+        ""
+      ]
+    },
+    {
+      "id": "gentium",
+      "fonts": "Gentium Plus",
+      "repo": "https://github.com/silnrsi/font-gentium",
+      "policy": "watch",
+      "reviewed": "1657d8b25c7f8ce4825681bcdcf094de9f900010",
+      "activity": "Active (Dec 2026)",
+      "versions": "1.504 / 7.000",
+      "notes": "Not Hebrew. SIL's own repository; finished fonts are attached to its releases.",
+      "watch": [
+        "OFL.txt",
+        "FONTLOG.txt"
+      ]
+    },
+    {
+      "id": "charis",
+      "fonts": "Charis SIL",
+      "repo": "https://github.com/silnrsi/font-charis",
+      "policy": "watch",
+      "reviewed": "47f4d88b91dd9869bf48468ce46513ab293c5132",
+      "activity": "Active (Dec 2026)",
+      "versions": "not compared",
+      "notes": "Not Hebrew. SIL's own repository; finished fonts are attached to its releases.",
+      "watch": [
+        "OFL.txt",
+        "FONTLOG.txt"
+      ]
+    },
+    {
+      "id": "andika",
+      "fonts": "Andika",
+      "repo": "https://github.com/silnrsi/font-andika",
+      "policy": "watch",
+      "reviewed": "f9a0403f19e8a1a2bfb653338e0550483a9550ea",
+      "activity": "Active (Dec 2026)",
+      "versions": "not compared",
+      "notes": "Not Hebrew. SIL's own repository; finished fonts are attached to its releases.",
+      "watch": [
+        "OFL.txt",
+        "FONTLOG.txt"
+      ]
+    },
+    {
+      "id": "doulos",
+      "fonts": "Doulos SIL",
+      "repo": "https://github.com/silnrsi/font-doulos",
+      "policy": "watch",
+      "reviewed": "cd7628a7ac38a24300259d8b5e0f90ece0e0877e",
+      "activity": "Quiet (Oct 2025)",
+      "versions": "not compared",
+      "notes": "Not Hebrew. SIL's own repository; finished fonts are attached to its releases.",
+      "watch": [
+        "OFL.txt",
+        "FONTLOG.txt"
+      ]
+    },
+    {
+      "id": "abyssinica",
+      "fonts": "Abyssinica SIL",
+      "repo": "https://github.com/silnrsi/font-abyssinica",
+      "policy": "watch",
+      "reviewed": "f9a83bfc71dbc4c213dcdb689180f88a63f593e0",
+      "activity": "Active (Nov 2026)",
+      "versions": "not compared",
+      "notes": "Not Hebrew. SIL's own repository; finished fonts are attached to its releases.",
+      "watch": [
+        "OFL.txt",
+        "FONTLOG.txt"
+      ]
+    },
+    {
+      "id": "scheherazade",
+      "fonts": "Scheherazade",
+      "repo": "https://github.com/silnrsi/font-scheherazade",
+      "policy": "watch",
+      "reviewed": "6e9c3b70922718af21fcfed1ada9343b7435c62c",
+      "activity": "Active (Dec 2026)",
+      "versions": "1.005 / not compared",
+      "notes": "Not Hebrew. SIL's own repository; finished fonts are attached to its releases.",
+      "watch": [
+        "OFL.txt",
+        "FONTLOG.txt"
+      ]
+    },
+    {
+      "id": "lateef",
+      "fonts": "Lateef",
+      "repo": "https://github.com/silnrsi/font-lateef",
+      "policy": "watch",
+      "reviewed": "6a5807de8f36718a076aa7e9dca8f25530e99ccf",
+      "activity": "Active (Dec 2026)",
+      "versions": "1.001 / 4.400",
+      "notes": "Not Hebrew. SIL's own repository; finished fonts are attached to its releases.",
+      "watch": [
+        "OFL.txt",
+        "FONTLOG.txt"
+      ]
+    },
+    {
+      "id": "amiri",
+      "fonts": "Amiri",
+      "repo": "https://github.com/aliftype/amiri",
+      "policy": "watch",
+      "reviewed": "d3d0c5cb6fe7196cb4a58608fc5c8ecd2e6e80fa",
+      "activity": "Active (Apr 2026)",
+      "versions": "0.108 / 1.003",
+      "notes": "Not Hebrew.",
+      "watch": [
+        "NEWS"
+      ]
+    },
+    {
+      "id": "comic-neue",
+      "fonts": "Comic Neue",
+      "repo": "https://github.com/crozynski/comicneue",
+      "policy": "watch",
+      "reviewed": "ef5be72411141d01f0b865df8edb47e552c11c3c",
+      "activity": "Dormant (2020)",
+      "versions": "1.000 / 2.51",
+      "notes": "Not Hebrew.",
+      "watch": [
+        ""
+      ]
+    }
+  ],
+  "unconnected_note": "Searched on GitHub, by name and author, in December 2026. GitLab and Codeberg were only covered through web search. Corrections are welcome.",
+  "unconnected": [
+    {
+      "fonts": "Shlomo, Shlomo Stam, Shlomo SemiStam",
+      "source": "Shlomo Orbach: sites.google.com/site/orlaeinayim"
+    },
+    {
+      "fonts": "Ezra SIL",
+      "source": "software.sil.org/ezra (finished; SIL has no public repository for it)"
+    },
+    {
+      "fonts": "Dyslexia Hebrew",
+      "source": "Jake Shoag: dyslex-kriyah.com"
+    },
+    {
+      "fonts": "Alef",
+      "source": "alef.hagilda.com (only repackagings on GitHub)"
+    },
+    {
+      "fonts": "Keter Aram Tsova, Taamey Ashkenaz, Taamey David, Makabi YG, Shmulik, Frank Curled Lamed, Hebrew Samaritan and the ancient Semitic scripts (Yoram Gnat)",
+      "source": "culmus.sourceforge.io"
+    },
+    {
+      "fonts": "Linux Libertine, Linux Biolinum",
+      "source": "SourceForge (finished in 2012). A living successor under another name: github.com/alerque/libertinus"
+    },
+    {
+      "fonts": "FreeSans, FreeSerif, FreeMono",
+      "source": "gnu.org/software/freefont (GNU Savannah; only mirrors on GitHub)"
+    },
+    {
+      "fonts": "M+ 1p",
+      "source": "The current M+ fonts (github.com/coz-m/MPLUS_FONTS) have no Hebrew, so do not update to them"
+    },
+    {
+      "fonts": "Meldo Rashi, Meldo Solitreo",
+      "source": "Nathan Gross: documentingjudeospanish.com"
+    },
+    {
+      "fonts": "BenOr Rashi",
+      "source": "David ben Or: sefaradizo.org"
+    },
+    {
+      "fonts": "Shuneet",
+      "source": "Michael Cunliffe Thompson: cunliffethompson.com"
+    },
+    {
+      "fonts": "Mashkit, Refoyl, Nachlaot",
+      "source": "Raphael Finkel: cs.uky.edu/~raphael/yiddish.html"
+    },
+    {
+      "fonts": "Noot, Ptil, Carmelit",
+      "source": "Amos Jerbi: amosjerbi.com"
+    },
+    {
+      "fonts": "Carmela, Cryptic A",
+      "source": "Nir Yenni"
+    },
+    {
+      "fonts": "2Q5, 4Q101, 4Q416, 4Q417, 4Q418, 4Q503",
+      "source": "University of Haifa, Scripta Qumranica Electronica (its GitHub account shows a database, no font repository found)"
+    },
+    {
+      "fonts": "Romm Vilna",
+      "source": "Ilan Elovitz"
+    },
+    {
+      "fonts": "Reuben",
+      "source": "Baruch Sienna"
+    },
+    {
+      "fonts": "Nesher Gadol, Nesher Katon",
+      "source": "Isaac Gantwerk Mayer"
+    },
+    {
+      "fonts": "Felix007",
+      "source": "Felix Wasserstein"
+    },
+    {
+      "fonts": "Asakim, Dragon, Nehama, Paskol",
+      "source": "Printer Killer: Open Font Library"
+    },
+    {
+      "fonts": "Migdal HaEmeq, Miri, Retro Perspective, Stop Motion, Tnua Libre",
+      "source": "Elad Mordechai Mizrahi: Open Font Library"
+    },
+    {
+      "fonts": "Looks Like S'pht, Squarish Sans CT, Hananiah",
+      "source": "Christtrekker: SourceForge"
+    },
+    {
+      "fonts": "Pfennig, Judson, Triod Postnaja",
+      "source": "Daniel Johnson (site gone; archived)"
+    }
+  ]
+}
